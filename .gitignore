@@ -1,0 +1,33 @@
+# Environment variables (never commit secrets)
+backend/.env
+
+# SQLite database
+backend/scam_shield.db
+
+# Python
+backend/__pycache__/
+backend/*.pyc
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
